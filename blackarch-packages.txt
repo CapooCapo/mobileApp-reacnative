@@ -1,0 +1,5 @@
+blackarch-officials
+dirsearch
+ffuf
+python-httpx-ntlm
+yay-debug
